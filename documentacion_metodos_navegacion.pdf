@@ -1,0 +1,468 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 4
+/Kids [ 4 0 R 8 0 R 10 0 R 15 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+>>
+>>
+/Contents 7 0 R
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+>>
+endobj
+6 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+>>
+endobj
+7 0 obj
+<<
+/Length 3885
+>>
+stream
+BT
+/F1 9 Tf
+50 750 Td
+/F2 12 Tf
+(RESUMEN DE METODOS, INTERFAZ Y NAVEGACION) Tj
+0 -18 Td
+/F1 9 Tf
+(Flutter app_api - guia de las pantallas CRUD de los modelos) Tj
+0 -14 Td
+/F1 9 Tf
+() Tj
+0 -14 Td
+/F2 12 Tf
+(1. METODOS Y RESPONSABILIDADES) Tj
+0 -18 Td
+/F1 9 Tf
+(createState\(\): conecta un StatefulWidget con su clase State.) Tj
+0 -14 Td
+/F1 9 Tf
+(initState\(\): inicia la carga de datos al abrir una pantalla de lista.) Tj
+0 -14 Td
+/F1 9 Tf
+(dispose\(\): libera los TextEditingController al salir de un formulario.) Tj
+0 -14 Td
+/F1 9 Tf
+(build\(\): construye la interfaz de cada pantalla y widget.) Tj
+0 -14 Td
+/F1 9 Tf
+(recargar\(\): vuelve a consultar el servicio y actualiza la lista.) Tj
+0 -14 Td
+/F1 9 Tf
+(registrar\(\) / editar\(\): leen campos, forman los datos y llaman al servicio del modelo.) Tj
+0 -14 Td
+/F1 9 Tf
+(eliminar\(\): llama al servicio para borrar el registro seleccionado.) Tj
+0 -14 Td
+/F1 9 Tf
+(mostrarMensaje\(\): presenta la respuesta o el error en un AlertDialog.) Tj
+0 -14 Td
+/F1 9 Tf
+(apiDateToInput\(\): normaliza una fecha para los campos de formulario.) Tj
+0 -14 Td
+/F1 9 Tf
+(formatDateInSpanish\(\): convierte una fecha reconocida a texto de calendario en espanol.) Tj
+0 -14 Td
+/F1 9 Tf
+(fromJson\(\): convierte los mapas JSON recibidos en objetos Dart.) Tj
+0 -14 Td
+/F1 9 Tf
+() Tj
+0 -14 Td
+/F2 12 Tf
+(2. OPERACIONES ASINCRONAS Y ESTADO) Tj
+0 -18 Td
+/F1 9 Tf
+(async / await: esperan respuestas de la API sin bloquear la interfaz.) Tj
+0 -14 Td
+/F1 9 Tf
+(try / catch: capturan errores de red, conversion o respuesta del servicio.) Tj
+0 -14 Td
+/F1 9 Tf
+(finally: apaga el indicador de carga incluso si ocurre un error.) Tj
+0 -14 Td
+/F1 9 Tf
+(mounted: comprueba que el widget siga activo antes de actualizarlo.) Tj
+0 -14 Td
+/F1 9 Tf
+(setState\(\): notifica a Flutter que debe reconstruir la interfaz.) Tj
+0 -14 Td
+/F1 9 Tf
+(TextEditingController: lee el texto introducido por el usuario.) Tj
+0 -14 Td
+/F1 9 Tf
+(trim\(\): quita espacios al inicio y final. int.parse / double.parse convierten texto en) Tj
+0 -14 Td
+/F1 9 Tf
+(numeros.) Tj
+0 -14 Td
+/F1 9 Tf
+() Tj
+0 -14 Td
+/F2 12 Tf
+(3. PROPIEDADES VISUALES) Tj
+0 -18 Td
+/F1 9 Tf
+(Scaffold: estructura general; drawer agrega el menu lateral compartido.) Tj
+0 -14 Td
+/F1 9 Tf
+(AppBar, title, centerTitle y actions: titulo, alineacion y botones superiores.) Tj
+0 -14 Td
+/F1 9 Tf
+(Drawer, DrawerHeader y ListTile: contenedor, encabezado y opciones del menu.) Tj
+0 -14 Td
+/F1 9 Tf
+(leading y title: icono izquierdo y texto de cada opcion.) Tj
+0 -14 Td
+/F1 9 Tf
+(FutureBuilder: muestra carga, error o datos segun el estado del Future.) Tj
+0 -14 Td
+/F1 9 Tf
+(ListView.builder: crea una fila por registro; FloatingActionButton abre registro.) Tj
+0 -14 Td
+/F1 9 Tf
+(SingleChildScrollView, Padding y Column: organizan y desplazan formularios.) Tj
+0 -14 Td
+/F1 9 Tf
+(TextField, controller, decoration, labelText y keyboardType: campos y teclado.) Tj
+0 -14 Td
+/F1 9 Tf
+(CircularProgressIndicator, ElevatedButton, AlertDialog y TextButton: carga, guardar y) Tj
+0 -14 Td
+/F1 9 Tf
+(mensajes.) Tj
+0 -14 Td
+/F1 9 Tf
+() Tj
+0 -14 Td
+/F2 12 Tf
+(4. MENU Y NAVEGACION) Tj
+0 -18 Td
+/F1 9 Tf
+(ModelNavigationDrawer guarda nombre, ruta e icono en _destinations.) Tj
+0 -14 Td
+/F1 9 Tf
+(destination.$1 es el nombre; destination.$2 es la ruta; destination.$3 es el icono.) Tj
+0 -14 Td
+/F1 9 Tf
+(Navigator.pop\(context\) cierra el menu; pushReplacementNamed abre la lista elegida.) Tj
+0 -14 Td
+/F1 9 Tf
+(AppRoutes.routes relaciona cada ruta con una pantalla.) Tj
+0 -14 Td
+/F1 9 Tf
+(MaterialApp recibe routes y usa initialRoute para abrir la ruta inicial \(/\).) Tj
+0 -14 Td
+/F1 9 Tf
+(El boton + abre el registro; tocar una fila abre su edicion.) Tj
+0 -14 Td
+/F1 9 Tf
+() Tj
+0 -14 Td
+/F2 12 Tf
+(5. MODELOS Y SERVICIOS) Tj
+0 -18 Td
+/F1 9 Tf
+(Las pantallas usan los servicios CRUD y los modelos para representar respuestas JSON.) Tj
+0 -14 Td
+ET
+endstream
+endobj
+8 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+>>
+>>
+/Contents 9 0 R
+/Parent 2 0 R
+>>
+endobj
+9 0 obj
+<<
+/Length 4017
+>>
+stream
+BT
+/F1 9 Tf
+50 750 Td
+/F1 9 Tf
+(Se alinearon claves JSON y rutas de API para evaluaciones y notas de matricula.) Tj
+0 -14 Td
+/F1 9 Tf
+(Se agregaron pantallas CRUD para aprendiz, instructor, evaluacion, imparte, matricula y) Tj
+0 -14 Td
+/F1 9 Tf
+(mat_eva.) Tj
+0 -14 Td
+/F1 9 Tf
+(Personas y cursos ya tenian pantallas y se integraron al menu.) Tj
+0 -14 Td
+/F1 9 Tf
+() Tj
+0 -14 Td
+/F2 12 Tf
+(6. API_DATE: DOS FUNCIONES CON OBJETIVOS DISTINTOS) Tj
+0 -18 Td
+/F1 9 Tf
+(apiDateToInput\(\) prepara la fecha para formularios: devuelve texto AAAA-MM-DD.) Tj
+0 -14 Td
+/F1 9 Tf
+(formatDateInSpanish\(\) prepara la fecha para mostrarla: devuelve, por ejemplo,) Tj
+0 -14 Td
+/F1 9 Tf
+(sabado, 6 de junio de 2026. No cambia la fecha que se envia a la API.) Tj
+0 -14 Td
+/F1 9 Tf
+() Tj
+0 -14 Td
+/F2 12 Tf
+(7. PASO A PASO: apiDateToInput\(dynamic value\)) Tj
+0 -18 Td
+/F1 9 Tf
+(1\) Convierte el valor recibido \(dynamic\) a texto con value.toString\(\).) Tj
+0 -14 Td
+/F1 9 Tf
+(2\) DateTime.tryParse intenta reconocer fechas ISO, como 2026-11-17 o una fecha/hora ISO.) Tj
+0 -14 Td
+/F1 9 Tf
+(3\) Si lo logra, arma ano-mes-dia. padLeft agrega ceros: 6 pasa a 06.) Tj
+0 -14 Td
+/F1 9 Tf
+(4\) Si no es ISO, una expresion regular busca dia de semana, coma, dia, nombre del mes y ano.) Tj
+0 -14 Td
+/F1 9 Tf
+(   En esta funcion el patron actual acepta meses completos en espanol y requiere el dia) Tj
+0 -14 Td
+/F1 9 Tf
+(   de semana seguido por coma.) Tj
+0 -14 Td
+/F1 9 Tf
+(5\) match.group\(1\), group\(2\) y group\(3\) contienen respectivamente dia, mes y ano.) Tj
+0 -14 Td
+/F1 9 Tf
+(6\) Convierte el nombre del mes a mayusculas y consulta el mapa ENERO -> 01, ..., DICIEMBRE) Tj
+0 -14 Td
+/F1 9 Tf
+(-> 12.) Tj
+0 -14 Td
+/F1 9 Tf
+(7\) Devuelve ano-mes-dia. Si no encuentra coincidencia o el mes no esta en el mapa, devuelve) Tj
+0 -14 Td
+/F1 9 Tf
+(   el texto original. Esta funcion no devuelve DateTime; devuelve String.) Tj
+0 -14 Td
+/F1 9 Tf
+() Tj
+0 -14 Td
+/F2 12 Tf
+(8. PASO A PASO: formatDateInSpanish\(String value\)) Tj
+0 -18 Td
+/F1 9 Tf
+(1\) Quita espacios externos con trim\(\) y primero intenta leer la fecha como ISO.) Tj
+0 -14 Td
+/F1 9 Tf
+(2\) Si falla, busca una fecha numerica dia/mes/ano con / o -, por ejemplo 6/6/2026.) Tj
+0 -14 Td
+/F1 9 Tf
+(   Interpreta el orden como dia/mes/ano, no como formato estadounidense mes/dia/ano.) Tj
+0 -14 Td
+/F1 9 Tf
+(3\) Si aun no la reconoce, busca una fecha textual. El dia de semana es opcional; tambien) Tj
+0 -14 Td
+/F1 9 Tf
+(   acepta la palabra de antes del mes o del ano y un punto despues de una abreviatura.) Tj
+0 -14 Td
+/F1 9 Tf
+(4\) El mapa reconoce nombres y abreviaturas en espanol e ingles: junio/jun, Nov/November,) Tj
+0 -14 Td
+/F1 9 Tf
+(etc.) Tj
+0 -14 Td
+/F1 9 Tf
+(   El valor del mes se pasa a minusculas antes de buscarlo.) Tj
+0 -14 Td
+/F1 9 Tf
+(5\) _makeCalendarDate verifica que mes y dia sean posibles y evita normalizar fechas) Tj
+0 -14 Td
+/F1 9 Tf
+(invalidas.) Tj
+0 -14 Td
+/F1 9 Tf
+(   Por ejemplo, no permite que el 31 de febrero termine convertido en una fecha de marzo.) Tj
+0 -14 Td
+/F1 9 Tf
+(6\) Si no se puede interpretar, conserva y devuelve el valor original sin modificar.) Tj
+0 -14 Td
+/F1 9 Tf
+(7\) Si es valida, usa listas de nombres de dias y meses en espanol. DateTime.weekday empieza) Tj
+0 -14 Td
+/F1 9 Tf
+(   en lunes = 1; por eso se usa weekday - 1 para elegir la etiqueta correcta.) Tj
+0 -14 Td
+/F1 9 Tf
+(8\) Devuelve: diaSemana, dia de mes de ano; ejemplo: martes, 17 de noviembre de 2026.) Tj
+0 -14 Td
+/F1 9 Tf
+() Tj
+0 -14 Td
+/F2 12 Tf
+(9. DONDE SE APLICA) Tj
+0 -18 Td
+/F1 9 Tf
+(formatDateInSpanish\(\) se usa al presentar las fechas de aprendices, evaluaciones, impartes y) Tj
+0 -14 Td
+/F1 9 Tf
+(matriculas. Los campos editables siguen usando AAAA-MM-DD, que es el formato apropiado para) Tj
+0 -14 Td
+/F1 9 Tf
+(enviar la fecha al backend. El servicio/backend es quien valida y guarda el valor en la) Tj
+0 -14 Td
+/F1 9 Tf
+(base.) Tj
+0 -14 Td
+/F1 9 Tf
+(Si una fecha tiene un formato no reconocido, aparecera tal cual; no se inventa una fecha.) Tj
+0 -14 Td
+ET
+endstream
+endobj
+10 0 obj
+<<
+/Contents 11 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 12 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2659
+>>
+stream
+Gatm=>BAN>&q9SYkXY(Wd4tuYZu98Xp@skn=biN&;d5N%Uc':_BL\C-OcWqbeKZ=^_*I)V_'$.Q^3k?qJ0>=eK`?<(nAbrd]+H/T0REdSNlEcbKBq4DVmGM'!TQ"/6oN.p3h8[V3#b4kSp`Z[Y9PcQ-kXqMGR=N=ip;`ZqIojmL04hth2FU0I/#,PUD"56`tQ;]=TR\%Qa72=GIRUe\@d7e#-P,fmK0QJ?@I-IrFQi5r;s;QR/IAqG(4a"48\@1YJ!g\__!=*3;cOW3/S[."JjF%BKfnacL8m*-#"b5P];dp3L@a:e@DiLYuhhJW1^G.7Cb?rUMB8>6:%cSa[&3"$Bt'!h>h:d<Z2pb8fWq=4R/a!s1i;PX[il,F?#$"B*6"pMKTOfpa/:"&]'2"<(g#tY:[WQrJ)mO-s(*0b9]>&DDI%qfdIMqV"(lMl!uUk-P0iDs#$sPq%rQ,`i4dB1eZfXBEXXZiR])HK(BF1&F?p`"GB<@!cmoBOOo?k#1'<4APk4CA'pd`4h8^KLNBG*J]4sS-BQ3[I.>Y9`MLrmEcG?@Sh.%cj]9Y5]_&Te"0f1'2ZT6bD$H(@AaBD;ZjRkhK2bOfZ)e@`>!b:N.\oQB.j--2WUYMF:LGYuM0U=;'j($Hg^ZIbgf%e+OnK'P^3DGaZ;t9]W<iep*6)U+&L'kI"*gL:&I2]8@4mOo'f]*UoCkW+O0a;PREnsun[S-QcbH1ZW<l+<?Jt*oqc.AY(Kt;2%)G,(=fHIFTn4!njA@AcS69V9DK<f*UM911\<G4QcRk8CDN(0'hP"Ou&/M(`arEbtONq?E+?(5$[JNp%JR)B>[;6Z'I>pjJD*;>K%``r@l"u@uA'7f1d>nZVW"iKM>&+tRcluRq8EXh'p*'Fg4Z"^P;^&2(!)rD8\LpLY5^2!9s#h%bF;@T61`_S7gX#a]c_<.AmV5D*W@iRti-c^W[gBsCgWf2U4'Rb.F-$sF,dB?\9t)Qcg(>ZqD8Ki3&]WjJ_KaiJ7QZKd>4u+37ZV-E/m@et@!`iHA0QJ+UG.S`%5)AB3OSIeDL.&6F>^)YND1%(MmL<",`V!#)FhWdF?#]*m.8s*[`WIQZuCIk<UV#$WS[g0/Uop=gm"(<P1YE7K`Q)H31h"!!"*.peflO7A4+Wd`=D3*b@2ui7<#B&>%[g?-#$l2!CA[a67'C.+pVDMTMGA-$\!P9nM=;rbu1PT3ke!u[nurGnpi1Gi:7n'@T?a(K%(`Eap!**F<eaG'9tGMLRQK8"=Lk:b2TLANh.$+8p"?pF3p'S<2sY$g^0F/GFHF_O<6sfhUJ.P?C8-eUa\hRH503$;Ti<#cCCala/jtRJQe1Y7W[aEPpK_WS@HJaN@Qg#"3>9D\>Q#HW]E+dGc%RhH?+X=jms+uQ$LX0=.kPnPKYaQq?-\o6Ke>8=HL3?718apcRtLpEh$''(*,NYVZ7_"j?5AKDS-9#NhqFUB>CaPf<>;b4UdmW<Lg]%A7`tLFlf>!Xl$#eQW@3SNqjo.D[9bT>DTCSQSWAJ(:5OR*8I%SH/;T%e+DN(hj:1m38u?hH/cc:PWD4h>`h*#7_BCMq[7e0a.@1H1[N)H@;g>uHau'$ohK>Y[]ok:[pu/E@/&A?!EDhtkpAa!UJ4/$CR9f<S#1cjR]aNTem.1t"B=ApG'Jt+PNbkqD&gA,]#V?I>AT2<#ssZL0>Qoa]+P:V+nN+@SZ>pcg>N_.7*"7-)D;gt?l3(uD(;VRX7"A!&Q^`*Dl*'\mT,'8(cu41QWS&Fb)LSPnm"UFoQ&HQLL2GT&&WFjLoZ4r\9N3*,o)SE+HT+9@.F!ehnQsaK=R5<!9[BdE-9@k\D9X-9C-gjF*ob1AuB)&^p1\#9q(II&6q$2_+!eR18ne6k>$UQ\9=Gc!+QhDj]>tmgPH.VNKmi[it@YD$GUTaLD7tpm6^X(F4P%teaLNp/L'"GZVe1)e*_:ANQ%i#[tpBR>I&^i&0B&e+&I[4U,Ylq^8G>HS_CCiiclH>,0ft)\9;2Y"35''8>JTE4oUc!.>QIu4VpNPm:>OVmPk823PDQ9[Pa<`HaE=;0@Ce`W!DU,l,i\ZCTWVlddqG/ihJB=0'L[U0'TiC]&(ZAoKs2_jS(5ol`0b*+SFfCDk9]0SN,r%[L6!ol(b4@DrUn*>q.uGSERE_\o/sg+,d4lgqJ=k/6.0&Z^u"58%,)NTI'OjC\m^b=;2iSKc'+uHR@Bo@-o1^f083D[?!;Qp=VJTgS&/IUF&&qT?1^0'CY:2ic_dU7,3"l+4sk8=N.&BJW]3Q`>1TM%1n*I?F9?;=$U6+BpA<UO<d&m$VhmJLJ2BaY\fnjpN%OMp)f7^.4=MP2U/F;X(pNs/.9m45&alPOl`PZ5lQRc5m=L"S6Cd`3_te,T-WYB.2OjFDR<uo0-3Gi3p>`"ot,tJ7YW:"hSPm-E>et?Vu=X,?'4%9,e/=Cj2`hb*g&PEGSkU2-"fmb[RMR.]M/b%#aR?I-*896q1U<FqAl+76V"V5MVrBQ>rGmndLkESdK4\;eZ=2GEn?=O2#qJ[2rD9qdX\`C)g%/40TdiPA,[#';]nkBAAB-a5FFY]gUnmDK%]:L8$F?%1LYL<%jp)a]_WJLQ=8aiMK`Q&DChDlF:g!'(n<O=Z5Z^WG1.Y8o`F@SGBRs!0.5U<ao~>
+endstream
+endobj
+12 0 obj
+<<
+/F1 13 0 R
+/F2 14 0 R
+>>
+endobj
+13 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+14 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+15 0 obj
+<<
+/Contents 16 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 12 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+16 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 789
+>>
+stream
+Gatm8>u)Co&:Dg-Qq(>6j"<>_dQSsWWK9@Hjkd&W[fh>u=Sl!M?XK@f!,ZG.WkR+HH0gsPh73k=8lU(9(0ECQ3iu5<d+k:oM]0i#4u\+L_%otCSefAslstjmZnBMkXG4$5LI"e&ZY<S&H*8PBo`VQ=/=ISF^Q-]D*1`,`'ZWAQ_+B26QWS.h&]-8I(\O6%6"3LUd+k=?hoiMJ>eMV`*kdZ`+-sYQO!_i+]>CqBAF`SE?S\ue?@it+n"@<&hQ]]n+l"A\oHRW\NZTqcJOpDD#ir?=V7kmpNf&d>e5@:G;E2\q_A4Mh`08T7?-7C;;G!A:hUfTLP8dEtM58s68L/MMqR=0UMXaAc\*-`\DTAi%Zq?8A$jgQID+QXhidtjAF<JI5)_CI2n/h3IJn(P+8$i[nZD-=fAZu)>p?ME3ANq`(np!87f4_nWi.;T"-8Q/5?)68"-q!"!JWHfEO3"BITt+aX(V\uTDIR'Zi9NLYV%R^jJo>A*]caO]SJWV=0aT(La^t36=PlOg+pk7G5jdE?R<<=R.-S]1Qp7"(s)%Z]"YNrPNes=TIH+3qVJh11+*t'DB;L+)<)<NW#DZkfQ(rA'j[,L7#Y"Gjq`Y-Tk;Wmd7U,9RA,gY$%>7eD-@#nfA6<kDZX\d!'65O+i]C1HN^>WoH`+\nQ/=3uj<#<S1eZ"%A>!%X,feDRU-;Yjlf$lIn<J3[APHW]bd0Ppc<Fi&f*kghY=Kk4F+jAN)*GuB;XDKul91)-A=heS]Yb2Z>O$]13r!$e%kLqq5IC]Jn)/GS:&~>
+endstream
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000133 00000 n 
+0000000182 00000 n 
+0000000320 00000 n 
+0000000417 00000 n 
+0000000519 00000 n 
+0000004456 00000 n 
+0000004594 00000 n 
+0000008663 00000 n 
+0000008865 00000 n 
+0000011617 00000 n 
+0000011661 00000 n 
+0000011769 00000 n 
+0000011882 00000 n 
+0000012084 00000 n 
+trailer
+<<
+/Size 17
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+12965
+%%EOF
